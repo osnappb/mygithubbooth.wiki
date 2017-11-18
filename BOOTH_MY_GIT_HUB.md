@@ -24,4 +24,4 @@ Wiki is a awesome solution for creating good structured and easy to scan through
 head over to Google Docs and copy then format all your pages from Github Wiki.
 Find the tool that can auto generate a doc from your Wiki repository
 .
-thank you very much for ready my wiki page [Indian Wedding Photographer](www.kumarsphotography.com) , I will continue to add more content as I get things started with my GitHub project. stay tuned! 
+thank you very much for ready my wiki page [Indian Wedding Photographer](www.kumarsphotography.com), I will continue to add more content as I get things started with my GitHub project. stay tuned! 
