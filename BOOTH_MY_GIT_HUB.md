@@ -1,27 +1,19 @@
-Welcome to the mygithubbooth wiki!
+Welcome to the MyGitHubBooth wiki!
 
-Hello World, This is my first GitHub wiki page. I will list the details shortly. 
+# Tips on hiring a photo booth company 
 
-Two the best common ways to pin down a project are README files and wikis:
+## types of booth
+It's extremely important that you check types of booth that they offer for weddings. is it [open air photo booth](www.osnaphotobooth.com) or enclosed photo booth. Trend has gone towards an open air booth lately as it accommodates more guests at the booth. Enclosed booths aren't history but they are just typical and old for newer generation of wedding couple. 
 
-README files are a quickest way for end users to learn more about your work.
+## social media friendly 
+does it provide any social media integration? do they have [GIF Photo Booth](www.osnapphotobooth.com/blog)? what's included in it? nowadays, most of the booths offers social media integration where guests are able to share their digital photographs via Facebook or Twitter or Email or Text message. You must ask them if their coverage includes any of these social media items. 
 
-Wikis on GitHub help you showcase detailed version of information about your project in a useful way.
+## access to digital photographs
+will they provide you an access to digital photographs from photo booth session? Most of the photo booth companies include ether online share or access through drop box. It is important you have an access to these photographs. 
 
-It’s a best practice to at least have a README on your project, as that would most likely be the first thing on your project that end user may want to have a look. 
+## quality of photographs
+this is probably the most important question you want to ask. you must check their website or blogs or entire photo booth session photographs to come to conclusion on quality of photographs that they are offering. Many [wedding photo booth](www.osnapphotobooth.com/blog) companies do not offer quality photographs as they advertise on their website. It is important to know types of camera that they are using through their [photo booth](www.osnapphotobooth.com). Beginners version of DSLR may not offer the high quality that you may expect so it will be great if you are able to get to detail level for this tip.
 
-### WIKIS
+there are many other tips but above listed are the most important ones. Good lucking finding the right photo booth company for your wedding. 
 
-GITHUB wikis are the best source for any project to list all details such as requirements whether it is business related or technical. you can list specification guidelines, you can list business context diagram, code logic, SOP documents, user guides, release notes etc. 
-
-how to best use it, how the design was implemented, manifestos on principles, and so on so forth. 
-you can list basically all kind of [open air photo booth](www.osnaphotobooth.com) that can be helpful to not only end user but more importantly to you as well. as we have a habit of forgetting about it.
-
-Wiki is a awesome solution for creating good structured and easy to scan through documentations. all in all, Yeah Github is great.
-
-### Two ways to export the wiki into PDF:
-
-head over to Google Docs and copy then format all your pages from Github Wiki.
-Find the tool that can auto generate a doc from your Wiki repository
-.
-thank you very much for ready my wiki page [Indian Wedding Photographer](www.kumarsphotography.com), I will continue to add more content as I get things started with my GitHub project. stay tuned! 
+ 
