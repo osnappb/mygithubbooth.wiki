@@ -7,35 +7,38 @@ Prime House Productions provide complete cinematic experience when it comes to w
 
 Prime House Productions has creative team of photographers who are extremely photography enthusiastic and in-depth photography knowledge. Team is capable of handling 15-20 weddings a year including the post production work. We are also equipped with the professional camera gears which allow us to perform beyond the clients expectation. Team has very good mixture of candid and creative shooting style as well as following event sequence to capture necessary portraits.
 
-legacy castle wedding
+## legacy castle wedding
 
-located prompton plains, nj
-castle
-occupancy 300
-beautiful lake outside with plety of open space to capyure photographs
-architecture building
-American & Indian Wedding
-merigold somerset nj
+* located prompton plains, nj
+* castle
+* occupancy 300
+* beautiful lake outside with plety of open space to capyure photographs
+* architecture building
+* American & Indian Wedding
 
-located somerset, nj - South Jersey
-mutltiple ballrooms
-occupancy 300-400
-plenty of space to capture photographs
-weddings and non-wedding events
-Sweet 16
+## merigold somerset nj
 
-located Ford, NJ - Central Jersey
-multiple ballrooms
-occupancy up to 600
-can handle up to 4-5 events at the same time
-outdoor fountain
-outdoor cocktail session
-weddings and non-wedding events
+* located somerset, nj - South Jersey
+* mutltiple ballrooms
+* occupancy 300-400
+* plenty of space to capture photographs
+* weddings and non-wedding events
+* Sweet 16
 
-Perona Farms Wedding
+## Royal Albert Palace
 
-located Andover, NJ
-Wedding venue
-outdoor park to capture beautiful photographs
-200 occupancy
-wedding and non-wedding events
+* located Ford, NJ - Central Jersey
+* multiple ballrooms
+* occupancy up to 600
+* can handle up to 4-5 events at the same time
+* outdoor fountain
+* outdoor cocktail session
+* weddings and non-wedding events
+
+## Perona Farms Wedding
+
+* located Andover, NJ
+* Wedding venue
+* outdoor park to capture beautiful photographs
+* 200 occupancy
+* wedding and non-wedding events
